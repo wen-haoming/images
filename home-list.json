@@ -1,0 +1,230 @@
+{
+  "list": [
+    {
+      "id": 1,
+      "type": "portrait",
+      "title": "宝丽来风格｜实现你与猫咪的温馨合照",
+      "description": "复古胶片质感，暗室闪光灯效果，画面柔和自然，适合日常温馨记录",
+      "promptUrl": "images/美女和猫自拍/data.json",
+      "images": [
+        "images/美女和猫自拍/1.jpg",
+        "images/美女和猫自拍/2.jpg",
+        "images/美女和猫自拍/3.jpg"
+      ],
+      "category": "portrait",
+      "tags": ["宝丽来", "复古", "猫咪", "胶片风"],
+      "createTime": "2025-01-30"
+    },
+    {
+      "id": 2,
+      "type": "portrait",
+      "title": "韩系情侣写真｜打造甜酷互动风格照片",
+      "description": "网红情侣照质感，柔光暖调，胶片颗粒感，注重人物互动细节与服饰质感还原",
+      "promptUrl": "images/美女和明星自拍/data.json",
+      "images": [
+        "images/美女和明星自拍/1.jpg",
+        "images/美女和明星自拍/2.jpg",
+        "images/美女和明星自拍/3.jpg"
+      ],
+      "category": "portrait",
+      "tags": ["韩系", "情侣", "写真", "胶片风"],
+      "createTime": "2025-01-31"
+    },
+    {
+      "id": 3,
+      "type": "portrait",
+      "title": "韩系情侣捏脸｜甜蜜互动写真风格",
+      "description": "韩系情侣写真风格，柔光暖调，胶片颗粒感，男生捏女生脸的甜蜜互动，呈现网红氛围感",
+      "promptUrl": "images/韩系情侣捏脸/data.json",
+      "images": [
+        "images/韩系情侣捏脸/1.png",
+        "images/韩系情侣捏脸/2.png",
+        "images/韩系情侣捏脸/3.png"
+      ],
+      "category": "portrait",
+      "tags": ["韩系", "情侣", "捏脸", "写真", "胶片风"],
+      "createTime": "2026-01-31"
+    },
+    {
+      "id": 4,
+      "type": "portrait",
+      "title": "生日拍立得｜甜美韩系蛋糕写真",
+      "description": "拍立得边框风格，韩系甜美妆容，超写实胶片质感，适合生日纪念照片创作",
+      "promptUrl": "images/生日/data.json",
+      "images": [
+        "images/生日/1.png",
+        "images/生日/2.png",
+        "images/生日/3.png"
+      ],
+      "category": "portrait",
+      "tags": ["生日", "拍立得", "韩系", "蛋糕", "写真"],
+      "createTime": "2026-01-31"
+    },
+    {
+      "id": 5,
+      "type": "portrait",
+      "title": "儿童和狗狗合照｜宝丽来温馨瞬间",
+      "description": "宝丽来相机风格，儿童与宠物温馨合照，闪光灯柔和散射，日常生活质感",
+      "promptUrl": "images/儿童和狗狗合照/data.json",
+      "images": [
+        "images/儿童和狗狗合照/1.png",
+        "images/儿童和狗狗合照/2.png"
+      ],
+      "category": "portrait",
+      "tags": ["儿童", "宠物", "狗狗", "宝丽来", "温馨"],
+      "createTime": "2026-01-31"
+    },
+    {
+      "id": 6,
+      "type": "portrait",
+      "title": "阳光直射自拍｜慵懒氛围感写真",
+      "description": "iPhone 5s复古风格，阳光直射人脸，酒吧暗调背景，慵懒情绪氛围感",
+      "promptUrl": "images/阳光直射自拍/data.json",
+      "images": [
+        "images/阳光直射自拍/1.png",
+        "images/阳光直射自拍/2.png",
+        "images/阳光直射自拍/3.png"
+      ],
+      "category": "portrait",
+      "tags": ["自拍", "阳光", "慵懒", "氛围感", "iPhone"],
+      "createTime": "2026-01-31"
+    },
+    {
+      "id": 7,
+      "type": "portrait",
+      "title": "富士山三宫格｜胶片质感艺术写真",
+      "description": "日本富士山雪景背景，富士胶片冷调风格，三宫格构图，文艺情绪氛围",
+      "promptUrl": "images/自拍富士山/data.json",
+      "images": [
+        "images/自拍富士山/1.png",
+        "images/自拍富士山/2.png",
+        "images/自拍富士山/3.png"
+      ],
+      "category": "portrait",
+      "tags": ["富士山", "三宫格", "胶片", "日本", "文艺"],
+      "createTime": "2026-01-31"
+    },
+    {
+      "id": 8,
+      "type": "portrait",
+      "title": "新年三格拼图｜喜庆马年甜美写真",
+      "description": "韩式清新人像风格，竖向三格拼图构图，纯红色摄影棚背景，专业棚拍质感，营造喜庆欢乐的中国新年氛围",
+      "promptUrl": "images/2026 新年组合照/data.json",
+      "images": [
+        "images/2026 新年组合照/1.jpg",
+        "images/2026 新年组合照/2.jpg",
+        "images/2026 新年组合照/3.jpg"
+      ],
+      "category": "portrait",
+      "tags": ["新年", "三格拼图", "马年", "韩式人像", "喜庆"],
+      "createTime": "2026-01-31"
+    },
+    {
+      "id": 9,
+      "type": "portrait",
+      "title": "新年喜庆写真｜红色背景棚拍风格",
+      "description": "商业广告级人像，纯红背景，专业棚拍质感，新年节日氛围，传统与现代结合的时尚风格",
+      "promptUrl": "images/2026 新年组合照2/data.json",
+      "images": [
+        "images/2026 新年组合照2/1.png",
+        "images/2026 新年组合照2/2.png",
+        "images/2026 新年组合照2/3.png"
+      ],
+      "category": "portrait",
+      "tags": ["新年", "喜庆", "红色背景", "商业人像", "棚拍"],
+      "createTime": "2026-02-01"
+    },
+    {
+      "id": 10,
+      "type": "portrait",
+      "title": "新年海马体艺术照｜高级潮玩风格",
+      "description": "高级海马体人像摄影，白色毛衣配红色背景，毛绒斑马玩具装饰，新年喜庆氛围，撞色系高级设计感",
+      "promptUrl": "images/新年海马体艺术照/data.json",
+      "images": [
+        "images/新年海马体艺术照/1.png",
+        "images/新年海马体艺术照/2.png",
+        "images/新年海马体艺术照/3.png"
+      ],
+      "category": "portrait",
+      "tags": ["新年", "海马体", "艺术照", "潮玩", "高级感"],
+      "createTime": "2026-02-01"
+    },
+    {
+      "id": 11,
+      "type": "portrait",
+      "title": "昏暗灯光写真｜90年代复古风格",
+      "description": "90年代复古相机风格，直射闪光灯，昏暗卧室氛围，温馨私人空间感，俏皮微笑",
+      "promptUrl": "images/昏暗的灯光/data.json",
+      "images": [
+        "images/昏暗的灯光/1.png",
+        "images/昏暗的灯光/2.png",
+        "images/昏暗的灯光/3.png"
+      ],
+      "category": "portrait",
+      "tags": ["复古", "90年代", "闪光灯", "温馨", "卧室"],
+      "createTime": "2026-02-01"
+    },
+    {
+      "id": 12,
+      "type": "portrait",
+      "title": "森林系自拍｜清新文艺户外写真",
+      "description": "日系清新户外人像，自然园林光影，柔和胶片质感，人物与自然互动，温柔治愈风格",
+      "promptUrl": "images/森林系自拍/data.json",
+      "images": [
+        "images/森林系自拍/1.png",
+        "images/森林系自拍/2.png",
+        "images/森林系自拍/3.png",
+        "images/森林系自拍/4.png"
+      ],
+      "category": "portrait",
+      "tags": ["森林系", "日系", "文艺", "户外", "清新"],
+      "createTime": "2026-02-01"
+    },
+    {
+      "id": 13,
+      "type": "portrait",
+      "title": "电影感自拍｜系列风格写真",
+      "description": "电影级别光影展示，自然光质感，参照原照风格生成系列同类型照片，姿势表情多变",
+      "promptUrl": "images/电影感自拍/data.json",
+      "images": [
+        "images/电影感自拍/1.png",
+        "images/电影感自拍/2.png",
+        "images/电影感自拍/3.png",
+        "images/电影感自拍/4.png"
+      ],
+      "category": "portrait",
+      "tags": ["电影感", "自拍", "系列照", "自然光", "特写"],
+      "createTime": "2026-02-01"
+    },
+    {
+      "id": 14,
+      "type": "portrait",
+      "title": "红色缎面写真｜仙女棒光影氛围",
+      "description": "红色缎面吊带裙，仙女棒火花光效，暗调氛围感，清新慵懒情绪感，暖光柔和光影",
+      "promptUrl": "images/红色衣服女性写真/data.json",
+      "images": [
+        "images/红色衣服女性写真/1.png",
+        "images/红色衣服女性写真/2.png",
+        "images/红色衣服女性写真/3.png",
+        "images/红色衣服女性写真/4.png"
+      ],
+      "category": "portrait",
+      "tags": ["红色", "仙女棒", "暗调", "氛围感", "光影"],
+      "createTime": "2026-02-01"
+    }
+  ],
+  "categories": [
+    { "id": "all", "name": "全部", "emoji": "✨" },
+    { "id": "韩系", "name": "韩系", "emoji": "🇰🇷" },
+    { "id": "情侣", "name": "情侣", "emoji": "💑" },
+    { "id": "胶片风", "name": "胶片风", "emoji": "📷" },
+    { "id": "宠物", "name": "宠物", "emoji": "🐾" },
+    { "id": "新年", "name": "新年", "emoji": "🧧" },
+    { "id": "生日", "name": "生日", "emoji": "🎂" },
+    { "id": "自拍", "name": "自拍", "emoji": "🤳" },
+    { "id": "文艺", "name": "文艺", "emoji": "🎨" },
+    { "id": "复古", "name": "复古", "emoji": "📼" },
+    { "id": "森林系", "name": "森林系", "emoji": "🌿" },
+    { "id": "电影感", "name": "电影感", "emoji": "🎬" }
+  ]
+}
